@@ -4,7 +4,7 @@ A Retrieval-Augmented Generation (RAG) app that lets you upload a PDF and ask qu
 
 **Live demo:** _add your Streamlit link here_
 
-![Screenshot]<img width="1066" height="850" alt="rag_projectss" src="https://github.com/user-attachments/assets/d4cb07dc-7c33-4404-bcba-77159185946c" />
+Screenshot:<img width="1066" height="850" alt="rag_projectss" src="https://github.com/user-attachments/assets/d4cb07dc-7c33-4404-bcba-77159185946c" />
 
 
 
