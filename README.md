@@ -2,7 +2,7 @@
 
 A Retrieval-Augmented Generation (RAG) app that lets you upload a PDF and ask questions about it. Answers are generated only from the document's content and include page references, so you can check them against the source.
 
-**Live demo:** _add your Streamlit link here_
+**Live demo:**https://rag-pdf-chatbot-personal.streamlit.app/
 
 Screenshot:<img width="1066" height="850" alt="rag_projectss" src="https://github.com/user-attachments/assets/d4cb07dc-7c33-4404-bcba-77159185946c" />
 
